@@ -1,0 +1,2 @@
+Welcome to the team-a-team wiki!
+This website was created with the purpose of help users decide where to go depending their budget. They will be able to share their experience, review places, complete a user profile, add their favorite destination. 
